@@ -69,7 +69,7 @@
 }
 
 body{
-background-color: skyblue;
+background-color: lightskyblue;
 }
 
 .menu{
@@ -198,4 +198,8 @@ display: none;
 .utility-nav{
 background-color: white;
 border-radius: 10px;
+}
+
+#skip-link{
+color: white;
 }
