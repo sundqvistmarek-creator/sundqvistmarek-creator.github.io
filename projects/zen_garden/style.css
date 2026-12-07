@@ -8,7 +8,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Average+Sans&display=swap');
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body { font-family: system-ui, sans-serif; max-width: 1100px; margin: 0 auto; }
-    img { display: block; width: 100%; background: #ddd; }
+    img { display: block; width: 100%; }
     h1 { font-size: 2rem; margin-bottom: 0.5rem; }
     h2 { font-size: 1.5rem; margin-bottom: 0.5rem; }
     p { color: #555; line-height: 1.6; margin-bottom: 0.5rem; }
@@ -94,3 +94,48 @@ height: 20px;
 width: 50%;
 height: 50%;
 }
+
+.card-list{
+display: grid;
+grid-template-columns: 1fr 1fr 1fr;
+column-gap: 40px;
+}
+
+.card img{
+width: 300px;
+height: 250px;
+}
+
+.card p{
+
+}
+
+#events{
+display: grid;
+grid-template-columns: 1fr 1fr;
+column-gap: 100px;
+}
+
+#centered{
+display: flex;
+justify-content: center;
+font-family: 
+}
+
+.quick-link-list{
+display: grid;
+grid-template-columns: 100px 100px 100px 100px 100px 100px 100px 100px;
+grid-template-rows: 1fr 1fr;
+column-gap: 30px;
+row-gap: 20px;
+}
+
+#district-contact{
+display: grid;
+grid-template-columns: 1fr 1fr;
+column-gap: 20px;
+height: 225px;
+margin: 30px;
+}
+
+
