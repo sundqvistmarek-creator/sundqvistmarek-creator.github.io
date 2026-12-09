@@ -209,6 +209,9 @@ border-radius: 10px;
 
 #skip-link{
 color: white;
+background-color: black;
+padding: 10px;
+border-radius: 15px;
 }
 
 .hero-image{
@@ -221,8 +224,15 @@ font-family: Impact, Haettenschweiler, 'Franklin Gothic Bold', Charcoal, 'Helvet
 
 .font2{
 font-family: 'Titan One', cursive;
+margin-bottom: 20px;
 }
 
 .more-link{
 margin-top: 20px;
+}
+
+.link-list{
+display: grid;
+grid-template-columns: 1fr 1fr 1fr 1fr;
+column-gap: 30px;
 }
